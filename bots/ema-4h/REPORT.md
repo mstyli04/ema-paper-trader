@@ -1,6 +1,6 @@
 # Bot A: EMA 9/21 on 4-hour candles
 
-Updated 2026-12-17 15:00 UTC. Paper money only: no real orders are ever sent. [← Both bots](../../REPORT.md)
+Updated 2026-12-17 20:29 UTC. Paper money only: no real orders are ever sent. [← Both bots](../../REPORT.md)
 
 **Rules:** EMA 9/21 crossover on 4-hour candles; market orders at the next open (0.40% fee + 0.05% slippage); ⅓ of equity per coin; entries halt at a 15% drawdown.
 
@@ -10,8 +10,8 @@ Started 2026-09-28 19:36 UTC with $10,000.00 of paper money. Go-live review on *
 
 |  | Bot | Buy & hold (⅓ each, never sells) |
 |---|---:|---:|
-| Equity | $8,409.48 | $5,285.82 |
-| Return | -15.91% | -47.14% |
+| Equity | $8,409.48 | $5,339.02 |
+| Return | -15.91% | -46.61% |
 | Max drawdown | -15.9% | -53.3% |
 
 ## Go-live bar
@@ -20,10 +20,10 @@ Started 2026-09-28 19:36 UTC with $10,000.00 of paper money. Go-live review on *
 
 | Check | Needed | Now | |
 |---|---|---|:-:|
-| Days of paper trading | 30+ | 79.8 | ✅ |
+| Days of paper trading | 30+ | 80.0 | ✅ |
 | Closed trades | 15+ | 18 | ✅ |
 | Net return after fees | above 0 | -15.9% | ❌ |
-| Beats buy & hold | yes | -15.9% vs -47.1% | ✅ |
+| Beats buy & hold | yes | -15.9% vs -46.6% | ✅ |
 | Max drawdown | under 15%, never halted | -15.9% | ❌ |
 | Backtest out-of-sample beat buy & hold | yes | -58.7% vs -35.7% | ❌ |
 
@@ -37,6 +37,8 @@ None. All cash.
 
 | Time (UTC) | Coin | Action | Price | P&L | Reason |
 |---|---|---|---:|---:|---|
+| 2026-12-17 20:00 | SOL-USD | SKIP | $57.66 |  | Bullish crossover skipped: entries halted (equity $8422.44 fell more than 15% below its $10000.00 peak on 2026-10-29T04:00:00Z). EMA9 56.20 vs EMA21 56.12 at 2026-12-17T20:00:00Z close |
+| 2026-12-17 20:00 | ETH-USD | SKIP | $1,487.10 |  | Bullish crossover skipped: entries halted (equity $8422.44 fell more than 15% below its $10000.00 peak on 2026-10-29T04:00:00Z). EMA9 1422.48 vs EMA21 1414.51 at 2026-12-17T20:00:00Z close |
 | 2026-12-13 04:00 | BTC-USD | SKIP | $47,941.57 |  | Bullish crossover skipped: entries halted (equity $8422.44 fell more than 15% below its $10000.00 peak on 2026-10-29T04:00:00Z). EMA9 47607.85 vs EMA21 47590.72 at 2026-12-13T04:00:00Z close |
 | 2026-12-12 16:00 | ETH-USD | SKIP | $1,471.31 |  | Bullish crossover skipped: entries halted (equity $8422.44 fell more than 15% below its $10000.00 peak on 2026-10-29T04:00:00Z). EMA9 1458.39 vs EMA21 1457.72 at 2026-12-12T16:00:00Z close |
 | 2026-12-09 20:00 | SOL-USD | SKIP | $61.61 |  | Bullish crossover skipped: entries halted (equity $8422.44 fell more than 15% below its $10000.00 peak on 2026-10-29T04:00:00Z). EMA9 60.79 vs EMA21 60.75 at 2026-12-09T20:00:00Z close |
@@ -50,7 +52,5 @@ None. All cash.
 | 2026-11-26 20:00 | BTC-USD | SKIP | $60,641.82 |  | Bullish crossover skipped: entries halted (equity $8422.44 fell more than 15% below its $10000.00 peak on 2026-10-29T04:00:00Z). EMA9 60262.97 vs EMA21 60214.62 at 2026-11-26T20:00:00Z close |
 | 2026-11-26 16:00 | SOL-USD | SKIP | $70.96 |  | Bullish crossover skipped: entries halted (equity $8422.44 fell more than 15% below its $10000.00 peak on 2026-10-29T04:00:00Z). EMA9 70.28 vs EMA21 70.27 at 2026-11-26T16:00:00Z close |
 | 2026-11-23 16:00 | BTC-USD | SKIP | $62,822.81 |  | Bullish crossover skipped: entries halted (equity $8422.44 fell more than 15% below its $10000.00 peak on 2026-10-29T04:00:00Z). EMA9 61204.35 vs EMA21 60997.78 at 2026-11-23T16:00:00Z close |
-| 2026-11-23 12:00 | SOL-USD | SKIP | $72.44 |  | Bullish crossover skipped: entries halted (equity $8422.44 fell more than 15% below its $10000.00 peak on 2026-10-29T04:00:00Z). EMA9 70.99 vs EMA21 70.85 at 2026-11-23T12:00:00Z close |
-| 2026-11-23 12:00 | ETH-USD | SKIP | $1,723.58 |  | Bullish crossover skipped: entries halted (equity $8422.44 fell more than 15% below its $10000.00 peak on 2026-10-29T04:00:00Z). EMA9 1709.37 vs EMA21 1708.72 at 2026-11-23T12:00:00Z close |
 
 Full history: [`ledger.csv`](ledger.csv) · equity every tick: [`equity.csv`](equity.csv) · backtest: [BACKTEST.md](../../backtest/BACKTEST.md)
