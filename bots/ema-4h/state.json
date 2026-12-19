@@ -9,14 +9,14 @@
     "SOL-USD": null
   },
   "lastProcessed": {
-    "BTC-USD": 1797667200,
-    "ETH-USD": 1797667200,
-    "SOL-USD": 1797667200
+    "BTC-USD": 1797681600,
+    "ETH-USD": 1797681600,
+    "SOL-USD": 1797681600
   },
   "lastPrice": {
-    "BTC-USD": 47283.63,
-    "ETH-USD": 1562.71,
-    "SOL-USD": 60.27
+    "BTC-USD": 47008.1,
+    "ETH-USD": 1547.58,
+    "SOL-USD": 59.89
   },
   "peakEquity": 10000,
   "halted": true,
@@ -26,6 +26,6 @@
     "ETH-USD": 2672.41,
     "SOL-USD": 118.36
   },
-  "lastRunAt": 1797688844,
+  "lastRunAt": 1797709428,
   "lastDailySummary": "2026-12-19"
 }
