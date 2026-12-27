@@ -1,1 +1,2 @@
 time_utc,symbol,action,price,qty,notional,fee,pnl,reason,cash_after,equity_after
+2026-12-26T00:00:00Z,ETH-USD,BUY,1586.4220,2.09592454,3325.02,8.31,,Bullish crossover: EMA9 crossed above EMA21; limit order filled (maker fee). EMA9 1528.02 vs EMA21 1527.69 at 2026-12-26T00:00:00Z close,6666.67,9995.12

@@ -1,6 +1,6 @@
 # Bot B: EMA 9/21 on daily candles, limit orders
 
-Updated 2026-12-26 23:34 UTC. Paper money only: no real orders are ever sent. [← Both bots](../../REPORT.md)
+Updated 2026-12-27 05:29 UTC. Paper money only: no real orders are ever sent. [← Both bots](../../REPORT.md)
 
 **Rules:** Pre-registered candidate B1 (see CANDIDATES.md): EMA 9/21 crossover on daily candles; limit order 0.10% better than the next open (0.25% maker fee), or chase at that day's close (0.40% + 0.05%) if it doesn't fill; ⅓ of equity per coin; entries halt at a 25% drawdown.
 
@@ -10,9 +10,9 @@ Started 2026-09-28 19:59 UTC with $10,000.00 of paper money. Go-live review on *
 
 |  | Bot | Buy & hold (⅓ each, never sells) |
 |---|---:|---:|
-| Equity | $10,000.00 | $5,626.81 |
-| Return | 0.00% | -43.73% |
-| Max drawdown | 0.0% | -52.3% |
+| Equity | $9,972.44 | $5,621.90 |
+| Return | -0.28% | -43.78% |
+| Max drawdown | -0.3% | -52.3% |
 
 ## Go-live bar
 
@@ -20,20 +20,24 @@ Started 2026-09-28 19:59 UTC with $10,000.00 of paper money. Go-live review on *
 
 | Check | Needed | Now | |
 |---|---|---|:-:|
-| Days of paper trading | 90+ | 89.1 | ⏳ |
+| Days of paper trading | 90+ | 89.4 | ⏳ |
 | Closed trades | 4+ | 0 | ⏳ |
-| Net return after fees | above 0 | 0.0% | ⏳ |
-| Max drawdown | under 50% of buy & hold's (-52.3%) | 0.0% | ✅ |
+| Net return after fees | above 0 | -0.3% | ⏳ |
+| Max drawdown | under 50% of buy & hold's (-52.3%) | -0.3% | ✅ |
 | Backtest out-of-sample return ÷ drawdown beat buy & hold | yes | 0.82 vs 0.09 | ✅ |
 
 ## Open positions
 
-None. All cash.
+| Coin | Quantity | Entry | Now | Value | Unrealised P&L | Opened (UTC) |
+|---|---:|---:|---:|---:|---:|---|
+| ETH-USD | 2.095925 | $1,586.42 | $1,577.24 | $3,305.78 | -$27.56 | 2026-12-26 00:00 |
 
 ## Trades so far
 
-0 closed · 0% won · profit factor 0.00 · average win $0.00 · average loss $0.00 · fees $0.00
+0 closed · 0% won · profit factor 0.00 · average win $0.00 · average loss $0.00 · fees $8.31
 
-No decisions yet. The bot waits for the next crossover.
+| Time (UTC) | Coin | Action | Price | P&L | Reason |
+|---|---|---|---:|---:|---|
+| 2026-12-26 00:00 | ETH-USD | BUY | $1,586.42 |  | Bullish crossover: EMA9 crossed above EMA21; limit order filled (maker fee). EMA9 1528.02 vs EMA21 1527.69 at 2026-12-26T00:00:00Z close |
 
 Full history: [`ledger.csv`](ledger.csv) · equity every tick: [`equity.csv`](equity.csv) · backtest: [CANDIDATES.md](../../backtest/CANDIDATES.md)
