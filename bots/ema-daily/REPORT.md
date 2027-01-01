@@ -1,6 +1,6 @@
 # Bot B: EMA 9/21 on daily candles, limit orders
 
-Updated 2026-12-31 16:17 UTC. Paper money only: no real orders are ever sent. [← Both bots](../../REPORT.md)
+Updated 2027-01-01 01:20 UTC. Paper money only: no real orders are ever sent. [← Both bots](../../REPORT.md)
 
 **Rules:** Pre-registered candidate B1 (see CANDIDATES.md): EMA 9/21 crossover on daily candles; limit order 0.10% better than the next open (0.25% maker fee), or chase at that day's close (0.40% + 0.05%) if it doesn't fill; ⅓ of equity per coin; entries halt at a 25% drawdown.
 
@@ -10,8 +10,8 @@ Started 2026-09-28 19:59 UTC with $10,000.00 of paper money. Go-live review on *
 
 |  | Bot | Buy & hold (⅓ each, never sells) |
 |---|---:|---:|
-| Equity | $10,015.33 | $5,644.17 |
-| Return | +0.15% | -43.56% |
+| Equity | $9,997.34 | $5,626.88 |
+| Return | -0.03% | -43.73% |
 | Max drawdown | -1.5% | -52.3% |
 
 ## Go-live bar
@@ -20,9 +20,9 @@ Started 2026-09-28 19:59 UTC with $10,000.00 of paper money. Go-live review on *
 
 | Check | Needed | Now | |
 |---|---|---|:-:|
-| Days of paper trading | 90+ | 93.8 | ✅ |
+| Days of paper trading | 90+ | 94.2 | ✅ |
 | Closed trades | 4+ | 0 | ❌ |
-| Net return after fees | above 0 | +0.2% | ✅ |
+| Net return after fees | above 0 | -0.0% | ❌ |
 | Max drawdown | under 50% of buy & hold's (-52.3%) | -1.5% | ✅ |
 | Backtest out-of-sample return ÷ drawdown beat buy & hold | yes | 0.82 vs 0.09 | ✅ |
 
@@ -30,7 +30,7 @@ Started 2026-09-28 19:59 UTC with $10,000.00 of paper money. Go-live review on *
 
 | Coin | Quantity | Entry | Now | Value | Unrealised P&L | Opened (UTC) |
 |---|---:|---:|---:|---:|---:|---|
-| ETH-USD | 2.095925 | $1,586.42 | $1,597.70 | $3,348.66 | $15.33 | 2026-12-26 00:00 |
+| ETH-USD | 2.095925 | $1,586.42 | $1,589.12 | $3,330.68 | -$2.66 | 2026-12-26 00:00 |
 
 ## Trades so far
 
